@@ -16,6 +16,6 @@ spec:
     spec:
       containers:
         - name: playground
-          image: usm4/iot-playground:v1
+          image: usm4/iot-playground:v2
           ports:
             - containerPort: 8888
